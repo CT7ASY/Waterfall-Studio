@@ -16,7 +16,7 @@ Capturas de waterfall fornecidas pelo autor. As três imagens têm as mesmas dim
 
 | Satélite | Golfinho | Sereia |
 |:---:|:---:|:---:|
-| ![Satélite no waterfall](waterfall-satelite.png) | ![Golfinho no waterfall](waterfall-golfinho.png) | ![Sereia no waterfall](waterfall-sereia.png) |
+| <img src="waterfall-satelite.png" alt="Satélite no waterfall" width="220" height="209"> | <img src="waterfall-golfinho.png" alt="Golfinho no waterfall" width="220" height="209"> | <img src="waterfall-sereia.png" alt="Sereia no waterfall" width="220" height="209"> |
 
 ## Funcionalidades
 

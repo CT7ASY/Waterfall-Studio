@@ -1,0 +1,15 @@
+WATERFALL STUDIO
+© 2026 Eduardo Arraia — CT7ASY. Todos os direitos reservados.
+
+Software de distribuição gratuita.
+A utilização do Waterfall Studio é da inteira responsabilidade dos utilizadores.
+A utilização é gratuita, mas a distribuição não implica a cedência dos direitos de autor.
+
+É proibida a venda, alteração, redistribuição ou apresentação do Waterfall Studio,
+total ou parcialmente, como obra de terceiros, salvo autorização expressa do autor.
+
+Estas condições aplicam-se ao Waterfall Studio. Os componentes de terceiros mantêm
+as respetivas licenças, disponibilizadas com o programa na pasta hamlib.
+
+Desenvolvido com assistência do OpenAI Codex na programação, revisão de código,
+testes e documentação, sob orientação e validação de Eduardo Arraia — CT7ASY.

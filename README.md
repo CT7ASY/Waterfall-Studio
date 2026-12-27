@@ -12,7 +12,6 @@ Software gratuito para Windows, desenvolvido por **Eduardo Arraia — CT7ASY**, 
 
 ## Exemplos de receção
 
-Capturas de waterfall fornecidas pelo autor. As três imagens têm as mesmas dimensões, mantendo a proporção e o conteúdo completo.
 
 | Satélite | Golfinho | Sereia |
 |:---:|:---:|:---:|

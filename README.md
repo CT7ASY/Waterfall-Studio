@@ -46,7 +46,7 @@ O executável **CT7ASY-Waterfall.exe** fica dentro da pasta **Waterfall Studio**
 
 ### Imagens de exemplo
 
-A pasta **Samples** acompanha o instalador e contém **Sereia 3.jpg**, **Sereia 1.jpg** e **Satelite 2.jpg**. O botão **Carregar imagem** abre primeiro esta pasta, junto do executável. As imagens originais também estão disponíveis em [Samples](Samples).
+A pasta **Samples** acompanha o instalador e contém **Sereia 3.jpg**, **Golfinho.jpg** e **Satelite 2.jpg**. O botão **Carregar imagem** abre primeiro esta pasta, junto do executável. As imagens originais também estão disponíveis em [Samples](Samples).
 
 Requer **Windows 10/11 de 64 bits** com **Microsoft .NET Framework 4.8**. O Hamlib é instalado com o programa; não é necessário configurar o rigctld separadamente.
 

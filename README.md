@@ -37,10 +37,16 @@ O resultado no recetor depende também da largura, da velocidade e da resoluçã
 ## Instalação
 
 1. Abre [Releases](https://github.com/CT7ASY/Waterfall-Studio/releases/latest).
-2. Descarrega **WaterfallStudio-Setup-1.0.exe** para a primeira versão pública.
+2. Descarrega **WaterfallStudio-Setup-1.0.1.exe**, a versão mais recente.
 3. Fecha qualquer versão aberta do Waterfall Studio e executa o instalador.
 4. O programa fica em **`C:\CT7ASY\Waterfall Studio`**, com o atalho **Waterfall Studio** no Ambiente de Trabalho.
 5. Na Configuração, escolhe a saída de áudio e, se pretenderes controlo de PTT, o modelo e a ligação ao rádio.
+
+O executável **CT7ASY-Waterfall.exe** fica dentro da pasta **Waterfall Studio**, com as pastas `assets`, `hamlib` e `Samples`.
+
+### Imagens de exemplo
+
+A pasta **Samples** acompanha o instalador e contém **Sereia 3.jpg**, **Sereia 1.jpg** e **Satelite 2.jpg**. O botão **Carregar imagem** abre primeiro esta pasta, junto do executável. As imagens originais também estão disponíveis em [Samples](Samples).
 
 Requer **Windows 10/11 de 64 bits** com **Microsoft .NET Framework 4.8**. O Hamlib é instalado com o programa; não é necessário configurar o rigctld separadamente.
 
